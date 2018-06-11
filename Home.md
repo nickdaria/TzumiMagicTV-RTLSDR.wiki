@@ -5,11 +5,11 @@
 
 ## Index
 * The Tzumi MagicTV
-* * Hardware
-* * Software
+  * Hardware
+  * Software
 * Set up
-* * Gaining root access via Serial
-* * Gaining root access via Update file
+  * Gaining root access via Serial
+  * Gaining root access via Update file
 * Community Software
-* * tzupload
-* * ParkerLReed's Channel Controller
+  * tzupload
+  * ParkerLReed's Channel Controller
